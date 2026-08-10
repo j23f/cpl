@@ -1,0 +1,4 @@
+﻿PORT 8080 LISTENING @ 0.0.0.0
+python running PIDs: 6384,11808
+LAN IPs: 192.168.0.111
+NO explicit 8080 firewall rule

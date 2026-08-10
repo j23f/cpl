@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>坦克大战 · 双人对战</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <canvas id="cv"></canvas>
+  <div id="hud"><span id="online">在线: 1</span></div>
+  <div id="overlay"></div>
+  <div id="controls">
+    <div id="joystick"><div id="knob"></div></div>
+    <div id="right">
+      <button id="fire">发射</button>
+      <div id="move">
+        <button id="fwd">前进</button>
+        <button id="back">后退</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+<script src="net.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

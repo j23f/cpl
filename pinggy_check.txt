@@ -1,0 +1,4 @@
+﻿ALIVE pid=7828
+=== OUT ===
+=== ERR ===
+Warning: Permanently added '[a.pinggy.io]:443' (RSA) to the list of known hosts.

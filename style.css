@@ -1,0 +1,30 @@
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html, body { height: 100%; overflow: hidden; background: #1b1b1b; font-family: system-ui, sans-serif; user-select: none; }
+#game { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+#cv { background: #2e7d32; touch-action: none; }
+
+#hud { position: fixed; top: 8px; right: 8px; color: #fff; background: rgba(0,0,0,0.4);
+       padding: 6px 10px; border-radius: 8px; font-size: 14px; z-index: 5; }
+
+#overlay { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+           background: rgba(0,0,0,0.55); z-index: 10; padding: 16px; }
+#overlay .card { background: #222; color: #fff; padding: 24px 28px; border-radius: 14px; text-align: center; max-width: 90%; }
+#overlay h2 { margin-bottom: 14px; font-size: 22px; }
+#overlay p { margin: 8px 0; font-size: 15px; opacity: 0.9; }
+#overlay button { margin-top: 14px; padding: 12px 22px; font-size: 18px; border: 0; border-radius: 10px;
+                  background: #43a047; color: #fff; cursor: pointer; }
+#overlay input { width: 100%; margin-top: 8px; padding: 8px; border-radius: 8px; border: 0; font-size: 13px; }
+
+#controls { position: fixed; left: 0; right: 0; bottom: 0; height: 40%; pointer-events: none; z-index: 8; }
+#joystick { position: absolute; left: 18px; bottom: 26px; width: 120px; height: 120px; border-radius: 50%;
+            background: rgba(255,255,255,0.12); border: 2px solid rgba(255,255,255,0.3); pointer-events: auto; }
+#knob { position: absolute; left: 35px; top: 35px; width: 50px; height: 50px; border-radius: 50%;
+        background: rgba(255,255,255,0.55); }
+#right { position: absolute; right: 18px; bottom: 26px; display: flex; flex-direction: column; align-items: center;
+         gap: 14px; pointer-events: auto; }
+#move { display: flex; gap: 12px; }
+#move button, #fire { width: 84px; height: 84px; border-radius: 50%; border: 0; font-size: 16px; color: #fff;
+                      background: rgba(33,150,243,0.85); cursor: pointer; }
+#fire { background: rgba(244,67,54,0.9); width: 96px; height: 96px; font-size: 18px; }
+#fwd { background: rgba(76,175,80,0.9); }
+#back { background: rgba(255,152,0,0.9); }
